@@ -34,7 +34,7 @@
     },
     {
       "path": ".github/workflows/ci-browser-acceptance.yml",
-      "sha256": "ef79b0a4b1bdfeee69e6090e31ee6b337cc165e2e8f15d9dab04b98ccb192859"
+      "sha256": "4e5fb94679dfc80c49dd6457b323628459e29de2c159984830d832813ef9af0b"
     },
     {
       "path": ".github/workflows/ci-e2e-shards.yml",
@@ -42,7 +42,7 @@
     },
     {
       "path": ".github/workflows/ci.yml",
-      "sha256": "ef6d01ad22d1d02da2a19faac082a0da98ca5c768e2f5d06e39d7fd6a942725d"
+      "sha256": "19d83a8c5f384ce58eeb6f79a2b0c2c1d183536fbe836617d69547e714e0425c"
     },
     {
       "path": ".github/workflows/compact-session-view.yml",
@@ -90,7 +90,7 @@
     },
     {
       "path": ".github/workflows/open-version-pr.yml",
-      "sha256": "ec011c2b75f39230a2c0b3b3378a8c675a76a59f82fa5ec872ff8b534f1d6f51"
+      "sha256": "55e6e7f6d7a7fdb775734d654a7afc3e5133fdd85b96dc1617a0038fe36c0ed5"
     },
     {
       "path": ".github/workflows/pr-ci-superseded.yml",
@@ -98,7 +98,7 @@
     },
     {
       "path": ".github/workflows/pr-ci.yml",
-      "sha256": "7e975a669e4e21c1aa380d513f6a8fbccf35c9629bdf740407c08d0dfe98bed8"
+      "sha256": "d450fbdb1fe8d2abe79499791487119d20b0028136f58b55c395db22f3d6ad57"
     },
     {
       "path": ".github/workflows/production-pr-heads.yml",
@@ -118,7 +118,7 @@
     },
     {
       "path": ".github/workflows/publish-canary.yml",
-      "sha256": "087cb13feba7bd66312488b80bc0bd49970d3838541fd415b8f1f1d5bc0398c6"
+      "sha256": "1cfd3143c15ae6afaf45dfaf8a4b2ae53ecf09f46e8ad3d8fc067ecee57a2930"
     },
     {
       "path": ".github/workflows/publish-desktop-image.yml",
@@ -126,11 +126,11 @@
     },
     {
       "path": ".github/workflows/publish-packages.yml",
-      "sha256": "205e790f15dd4c87ddddc85277b7b81051b2d9d9506c9aac2ab5a953e8cca86a"
+      "sha256": "8c4753658fe336c812e21bb10dfe3beb29ec42f09cb3967b15ed1444e824a666"
     },
     {
       "path": ".github/workflows/publish-stable.yml",
-      "sha256": "bdbd818e8d4e58cfa55a713da2267c7bb583fc7b3127e9d404edbdfbdbeb67ec"
+      "sha256": "8082fdc564072d80627e25b70add6198816bfc2411ca2cd9d00cace4944a7560"
     },
     {
       "path": ".github/workflows/reconcile-canary-publication.yml",
@@ -146,19 +146,19 @@
     },
     {
       "path": ".github/workflows/release-acceptance.yml",
-      "sha256": "e5d8bf07bc7875cde8ea40124545355407f96db19149a652b9c6eb02cbc396cb"
+      "sha256": "8d81988ce7dbce9298ee58e54d2bbe48f65902f0d421a6153301689b4c7b9fc0"
     },
     {
       "path": ".github/workflows/release-candidate.yml",
-      "sha256": "ce74793436faf6dd993278cf3b523dc65f1af948539ab54820f4e49def4dd5b5"
+      "sha256": "6d0f2545eb5440f2cdb81d8303899511e6a896ffe1cdfb636e19fbe34d5573ee"
     },
     {
       "path": ".github/workflows/release-embedded.yml",
-      "sha256": "84ee20aec70559c306be1e51124d621964ed5365f05a3df3204217ba430e91bb"
+      "sha256": "c34960a3d99c73c6f9401759f4ceb4924ef78cf5354dd46eb29920f435d68860"
     },
     {
       "path": ".github/workflows/release-publication-admission.yml",
-      "sha256": "1ec7d96fbbac21f24776e6732eced4ae097c14d96b865eec865e5427e4c58cbb"
+      "sha256": "c7812fcbba69a0c44bbae9be2a2d296db8d8a64d48f39e9e88559bc97658b67f"
     },
     {
       "path": ".github/workflows/release-source-admission.yml",
@@ -166,7 +166,7 @@
     },
     {
       "path": ".github/workflows/release.yml",
-      "sha256": "82ea5bdae0c07806a420d400637f7dd592018c91273fcc73677a810ce98282b1"
+      "sha256": "4d482607cab339cecce57b751562950e259ba6682a900b030c7658f608d984a6"
     },
     {
       "path": ".github/workflows/retain-release-controller.yml",
@@ -186,7 +186,7 @@
     },
     {
       "path": ".github/workflows/staging-canary-dispatch.yml",
-      "sha256": "2d8092283b8a218ecf82a7ea0bfe4650df8c4edbcd0d4c374d89727f5b2cf9e3"
+      "sha256": "519dd26ee5fd9385ac6c974e1ce3e49232c3aaf8860c11157f6867995dd455d7"
     },
     {
       "path": ".github/workflows/verify-public-container-packages.yml",
