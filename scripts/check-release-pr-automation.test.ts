@@ -5344,8 +5344,14 @@ describe("workflow contracts", () => {
     expect(beforeInstall.map((step: any) => step.name)).toEqual([
       "Restore complete checkout history without listing refs",
     ]);
-    expect(beforeInstall[0]?.run).toContain("git fetch --quiet");
-    expect(beforeInstall[0]?.run).toContain(">/dev/null 2>&1");
+    expect(beforeInstall[0]?.run.trim()).toBe("bash scripts/ci/restore-checkout-history.sh");
+    const restoreScript = readFileSync(
+      join(root, "scripts/ci/restore-checkout-history.sh"),
+      "utf8",
+    );
+    expect(restoreScript).toContain("git fetch --quiet");
+    expect(restoreScript).toContain(">/dev/null 2>&1");
+    expect(restoreScript).toContain("git ls-remote --exit-code --heads origin production");
     for (const stepName of [
       "Validate changeset release plan",
       "Profile impacted TypeScript 7 projects",
